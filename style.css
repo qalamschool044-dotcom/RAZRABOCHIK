@@ -610,3 +610,176 @@ body {
 }
 
 
+
+
+
+
+
+
+
+
+
+
+.mm37 {
+    width: 100%;
+    min-height: 340px;
+    position: relative;
+    padding-top: 35px;
+    background: #ffffff;
+    overflow: hidden;
+}
+
+.mm38 {
+    max-width: 850px;
+    margin: auto;
+}
+
+.mm39 {
+    text-align: center;
+    color: #142b5b;
+    font-size: 35px;
+    font-weight: 400;
+    margin-bottom: 25px;
+    letter-spacing: 1px;
+}
+
+.mm39 b {
+    font-weight: 700;
+}
+
+
+
+
+.mm40 {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    gap: 40px;
+    margin-bottom: 300px;
+}
+
+.mm41,
+.mm42,
+.mm43,
+.mm44 {
+    width: 25%;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+}
+
+.mm41 img,
+.mm42 img,
+.mm43 img,
+.mm44 img {
+    width: 166px;
+    height: 160px;
+    object-fit: contain;
+}
+
+.mm41 p,
+.mm42 p,
+.mm43 p,
+.mm44 p {
+    font-size: 30px;
+    color: #484653;
+    margin-top: 10px;
+}
+
+
+
+.mm45 {
+    width: 100%;
+    height: 105px;
+    text-align: center;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+    
+}
+
+.mm45 img {
+    width: 100%;
+    height: 329.6px;
+    object-fit: fill;
+    position: absolute;
+    bottom: 0;
+    left: 0;
+}
+
+.mm45 p {
+    position: absolute;
+    bottom: 20px;
+    left: 50%;
+    transform: translateX(-50%);
+
+    color: #ffffff;
+    font-size: 15px;
+    letter-spacing: 1px;
+    white-space: nowrap;
+}
+
+
+
+
+@media (max-width: 768px) {
+
+    .mm37 {
+        min-height: 900px;
+        padding: 25px 15px 0;
+    }
+
+    .mm38 {
+        width: 100%;
+    }
+
+    .mm39 {
+        font-size: 18px;
+        margin-bottom: 35px;
+    }
+
+    .mm40 {
+        flex-direction: column;
+        gap: 32px;
+    }
+
+    .mm41,
+    .mm42,
+    .mm43,
+    .mm44 {
+        width: 100%;
+    }
+
+    .mm41 img,
+    .mm42 img,
+    .mm43 img,
+    .mm44 img {
+        width: 166px;
+        height: 160px;
+    }
+
+    .mm41 p,
+    .mm42 p,
+    .mm43 p,
+    .mm44 p {
+        font-size: 30px;
+        margin-top: 10px;
+    }
+
+    .mm45 {
+        height: 120px;
+    }
+
+    .mm45 img {
+        width: 100%;
+        height: 100%;
+    }
+
+    .mm45 p {
+        font-size: 12px;
+        bottom: 7px;
+    }
+
+}
+
+
